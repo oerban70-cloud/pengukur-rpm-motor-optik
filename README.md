@@ -9,7 +9,7 @@ bersama putaran total dan RPM tertinggi. Kalau RPM melewati 3000, buzzer
 berbunyi sebagai peringatan sebelum motor bekerja terlalu berat.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/TuPF8R_K8Q8
 
 ## Komponen
 
