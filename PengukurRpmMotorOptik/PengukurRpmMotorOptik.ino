@@ -18,7 +18,7 @@
   ubah JUMLAH_LUBANG di bawah. Cakram 10 lubang berarti 10 pulsa
   per putaran penuh.
 
-  Video penjelasan (60 detik): link menyusul setelah upload
+  Video penjelasan (60 detik): https://youtube.com/shorts/TuPF8R_K8Q8
   Repo: https://github.com/oerban70-cloud/pengukur-rpm-motor-optik
 */
 
